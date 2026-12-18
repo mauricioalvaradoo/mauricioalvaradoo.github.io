@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mauricio Alvarado | Economist</title>
+<meta name="description" content="Mauricio Alvarado, economist (PUCP) and incoming M.Sc. student in Economics at PUC-Rio. Research in empirical macroeconomics, uncertainty, monetary policy, and inflation dynamics. Research Assistant at the Inter-American Development Bank.">
+<meta name="author" content="Mauricio Alvarado">
+<meta name="keywords" content="Mauricio Alvarado, economist, economics, macroeconomics, uncertainty, monetary policy, inflation, Bayesian VAR, PUCP, PUC-Rio, Inter-American Development Bank, Peru">
+<link rel="canonical" href="https://mauricioalvaradoo.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Mauricio Alvarado | Economist">
+<meta property="og:description" content="Mauricio Alvarado, economist (PUCP) and incoming M.Sc. student in Economics at PUC-Rio. Research in empirical macroeconomics, uncertainty, monetary policy, and inflation dynamics. Research Assistant at the Inter-American Development Bank.">
+<meta property="og:url" content="https://mauricioalvaradoo.github.io/">
+<meta property="og:image" content="https://mauricioalvaradoo.github.io/photo.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f4e8c'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3EMA%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Mauricio Alvarado","jobTitle":"Economist","url":"https://mauricioalvaradoo.github.io/","image":"https://mauricioalvaradoo.github.io/photo.jpg","alumniOf":"Pontificia Universidad Católica del Perú","affiliation":"Inter-American Development Bank","knowsAbout":["Empirical macroeconomics","Uncertainty","Monetary policy","Inflation dynamics","Bayesian VAR"],"sameAs":["https://scholar.google.com/citations?user=epOKzLQAAAAJ","https://www.linkedin.com/in/mauricioalvaradoo/","https://github.com/mauricioalvaradoo","https://orcid.org/0009-0008-3665-8492"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --text: #1f2328;
+    --muted: #6a6f76;
+    --line: #e6e8eb;
+    --soft: #f5f7fa;
+    --accent: #1f4e8c;
+    --accent-dark: #123661;
+    --accent-soft: #e8eff8;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+  body { margin: 0; font-family: "Lexend", system-ui, sans-serif; font-weight: 300; color: var(--text); font-size: 14px; line-height: 1.65; background: #fff; }
+  a { color: var(--accent); text-decoration: none; font-weight: 400; transition: color .15s; }
+  a:hover { color: var(--accent-dark); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  b, strong { font-weight: 600; }
+  p { margin: 0 0 12px; text-align: justify; hyphens: auto; }
+  ul { margin: 0 0 12px; padding-left: 20px; }
+  li { margin-bottom: 6px; text-align: justify; }
+  li::marker { color: var(--accent); }
+
+  /* Top bar */
+  .topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.88); backdrop-filter: saturate(180%) blur(10px); -webkit-backdrop-filter: saturate(180%) blur(10px); border-bottom: 1px solid var(--line); }
+  .topbar .inner { max-width: 1080px; margin: 0 auto; padding: 12px 28px; display: flex; justify-content: space-between; align-items: center; }
+  .topbar .brand { font-weight: 600; color: var(--text); font-size: 14px; }
+  .topbar .brand:hover { text-decoration: none; color: var(--accent); }
+  .topbar nav a { color: var(--muted); font-size: 13.5px; margin-left: 22px; }
+  .topbar nav a:hover { color: var(--accent); text-decoration: none; }
+
+  .page { max-width: 1080px; margin: 0 auto; padding: 0 28px 64px; }
+
+  /* Hero */
+  header.hero { display: flex; justify-content: space-between; align-items: center; gap: 40px; padding: 52px 0 40px; }
+  header.hero h1 { font-size: 31.5px; font-weight: 600; margin: 0 0 8px; letter-spacing: -0.6px; line-height: 1.15; }
+  header.hero .tagline { color: var(--muted); font-size: 14.5px; margin: 0 0 22px; text-align: left; }
+  header.hero img { width: 112px; height: 112px; object-fit: cover; object-position: center 30%; border-radius: 8px; flex-shrink: 0; }
+  .icons { display: flex; flex-wrap: wrap; gap: 10px; }
+  .icons a { display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 40px; min-width: 40px; padding: 0 10px; border-radius: 20px; background: var(--soft); color: var(--accent); border: 1px solid var(--line); transition: background .15s, color .15s, transform .15s, border-color .15s; }
+  .icons a:hover { background: var(--accent); color: #fff; border-color: var(--accent); text-decoration: none; transform: translateY(-2px); }
+  .icons svg { width: 19px; height: 19px; }
+  .icons a.cv { padding: 0 14px 0 12px; font-weight: 500; font-size: 13.5px; }
+
+  /* Sections */
+  section { padding: 36px 0 30px; border-top: 1px solid var(--line); }
+  h2 { font-size: 21px; font-weight: 600; margin: 0 0 20px; letter-spacing: -0.3px; display: flex; align-items: center; gap: 10px; }
+  h2::before { content: ""; width: 4px; height: 20px; border-radius: 2px; background: var(--accent); }
+  h3 { font-size: 14px; font-weight: 600; margin: 20px 0 8px; }
+  .about p:first-child { font-size: 14.5px; }
+  .interests { background: var(--soft); border-radius: 10px; padding: 14px 18px 6px; margin-top: 18px; }
+  .interests h3 { margin-top: 0; color: var(--accent-dark); }
+
+  /* Entries */
+  .entry { margin-bottom: 24px; }
+  .entry:last-child { margin-bottom: 0; }
+  .entry .title { font-weight: 500; }
+  .entry p .title { color: var(--text); }
+  .entry p a.title { color: var(--accent); }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+  .row .org { font-weight: 600; font-size: 14.5px; }
+  .date { color: var(--muted); font-size: 12.5px; white-space: nowrap; background: var(--soft); border: 1px solid var(--line); border-radius: 12px; padding: 1px 10px; }
+  .role { font-style: italic; color: #4a4f56; margin: 2px 0 8px; }
+  .job { padding-left: 16px; border-left: 2px solid var(--line); margin-bottom: 26px; }
+  .job:hover { border-left-color: var(--accent); }
+  .job:last-child { margin-bottom: 0; }
+
+  /* Dropdowns */
+  details { margin-top: 4px; }
+  summary { cursor: pointer; list-style: none; display: inline-flex; align-items: center; gap: 7px; font-size: 12.5px; font-weight: 500; color: var(--accent); background: var(--accent-soft); border-radius: 14px; padding: 3px 12px 3px 10px; user-select: none; transition: background .15s, color .15s; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: ""; width: 6px; height: 6px; border-right: 1.6px solid currentColor; border-bottom: 1.6px solid currentColor; transform: rotate(-45deg); transition: transform .2s; }
+  details[open] summary::before { transform: rotate(45deg) translate(-1px,-1px); }
+  summary:hover { background: var(--accent); color: #fff; }
+  .drop { margin: 12px 0 4px; padding: 14px 18px 6px; background: var(--soft); border-radius: 10px; font-size: 13.5px; color: #333; }
+  .drop h4 { font-size: 13.5px; font-weight: 600; margin: 14px 0 6px; color: var(--accent-dark); }
+  .drop p, .drop li { text-align: left; hyphens: manual; }
+  .drop .cite { display: block; }
+  .drop .task { display: block; margin-top: 3px; color: #333; }
+  .drop li:has(.cite) { margin-bottom: 10px; }
+  .drop h4:first-child { margin-top: 0; }
+
+  /* Teaching */
+  /* Papers */
+  .papers { list-style: none; counter-reset: paper; padding: 0; margin: 0; }
+  .papers > li { counter-increment: paper; position: relative; padding-left: 34px; margin-bottom: 20px; text-align: left; }
+  .papers > li:last-child { margin-bottom: 0; }
+  .papers > li::before { content: counter(paper); position: absolute; left: 0; top: 1px; width: 22px; height: 22px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); font-size: 12.5px; font-weight: 600; display: flex; align-items: center; justify-content: center; }
+  .papers p { margin-bottom: 0; }
+  .papers .ptitle { margin-bottom: 2px; }
+  .papers .pmeta { color: var(--muted); font-size: 13.5px; margin-bottom: 1px; text-align: left; }
+  .papers .btns { margin-top: 8px; }
+  .papers .title { font-weight: 500; }
+  .btns { display: flex; flex-wrap: wrap; gap: 8px; }
+  .pill { display: inline-flex; align-items: center; gap: 5px; font: inherit; font-size: 12.5px; font-weight: 500; color: var(--accent); background: var(--accent-soft); border: none; border-radius: 14px; padding: 3px 12px; cursor: pointer; transition: background .15s, color .15s; }
+  .pill:hover { background: var(--accent); color: #fff; text-decoration: none; }
+  .pill svg { width: 13px; height: 13px; }
+  .toggle::before { content: ""; width: 6px; height: 6px; border-right: 1.6px solid currentColor; border-bottom: 1.6px solid currentColor; transform: rotate(-45deg); transition: transform .2s; margin-right: 2px; }
+  .toggle[aria-expanded="true"]::before { transform: rotate(45deg) translate(-1px,-1px); }
+  .papers .drop { margin-top: 10px; }
+
+  /* Teaching */
+  .level { font-size: 12.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .6px; color: var(--accent-dark); margin: 16px 0 4px; }
+  .course { margin-left: 18px; padding: 6px 0; border-bottom: 1px solid var(--line); }
+  .course:last-child { border-bottom: none; }
+  .cname { font-weight: 500; }
+  .code { color: var(--muted); font-size: 12px; font-weight: 300; margin-left: 6px; }
+  .sem { color: var(--muted); font-size: 13px; white-space: nowrap; }
+  .prof { color: var(--muted); font-size: 13px; margin-top: 1px; }
+
+  /* Skills */
+  .skills { list-style: none; padding: 0; display: grid; grid-template-columns: 170px 1fr; gap: 10px 18px; }
+  .skills dt { font-weight: 600; }
+  .skills dd { margin: 0; color: #333; }
+
+  footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--line); color: #9aa0a6; font-size: 12px; display: flex; justify-content: space-between; }
+
+  @media (max-width: 640px) {
+    .topbar nav { display: none; }
+    .page { padding: 0 18px 56px; }
+    header.hero { flex-direction: column-reverse; align-items: flex-start; gap: 20px; padding-top: 30px; }
+    header.hero img { width: 96px; height: 96px; }
+    header.hero h1 { font-size: 26px; }
+    .row { flex-direction: column; gap: 4px; }
+    p, li { text-align: left; }
+    .skills { grid-template-columns: 1fr; gap: 2px; }
+    .skills dd { margin-bottom: 10px; }
+  }
+  /* ---- Balanced overrides ---- */
+  li::marker { color: #9aa0a6; }
+  h2::before { width: 3px; height: 18px; }
+  h2 { font-size: 20px; }
+  .icons a { background: #fff; color: var(--accent); }
+  .icons a:hover { transform: none; }
+  .interests { background: var(--soft); }
+  .interests h3 { color: var(--text); }
+  .date { background: none; border: none; padding: 0; }
+  summary, .pill { background: #fff; border: 1px solid #c9d6e8; color: var(--accent); }
+  summary:hover, .pill:hover { background: var(--accent-soft); border-color: var(--accent); color: var(--accent-dark); }
+  .drop { background: var(--soft); }
+  .drop h4 { color: var(--text); }
+  .papers > li::before { background: none; color: var(--accent); font-weight: 500; content: counter(paper) "."; justify-content: flex-start; }
+  .papers > li { padding-left: 24px; }
+  .level { color: var(--accent-dark); }
+</style>
+</head>
+<body>
+<div class="topbar"><div class="inner">
+  <a class="brand" href="#">Mauricio Alvarado</a>
+  <nav><a href="#research">Research</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#teaching">Teaching</a><a href="#skills">Skills</a></nav>
+</div></div>
+<div class="page">
+
+<header class="hero">
+  <div>
+    <h1>Mauricio Alvarado</h1>
+    <p class="tagline">Incoming M.Sc. student in Economics at Pontifícia Universidade Católica do Rio de Janeiro (Brazil).</p>
+    <nav class="icons" aria-label="Profiles">
+      <a href="https://scholar.google.com/citations?user=epOKzLQAAAAJ" title="Google Scholar" aria-label="Google Scholar">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3 1.5 9.5 12 16l8.5-5.26V16h2V9.5L12 3Zm-6.75 9.6v3.65C5.25 18.3 8.27 20 12 20s6.75-1.7 6.75-3.75V12.6L12 16.78 5.25 12.6Z"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/in/mauricioalvaradoo/" title="LinkedIn" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M5.2 3.5a2.2 2.2 0 1 1 0 4.4 2.2 2.2 0 0 1 0-4.4ZM3.3 9.3h3.8v11.2H3.3zM9.4 9.3H13v1.55h.05c.5-.95 1.73-1.95 3.57-1.95 3.82 0 4.53 2.5 4.53 5.77v5.83h-3.8v-5.17c0-1.23-.02-2.82-1.72-2.82-1.72 0-1.98 1.34-1.98 2.73v5.26H9.4z"/></svg>
+      </a>
+      <a href="https://github.com/mauricioalvaradoo" title="GitHub" aria-label="GitHub">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-1.9c-3.12.68-3.78-1.5-3.78-1.5-.51-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.68.08-.68 1.12.08 1.72 1.15 1.72 1.15 1 1.72 2.62 1.22 3.26.93.1-.72.39-1.22.71-1.5-2.49-.28-5.11-1.25-5.11-5.55 0-1.22.44-2.22 1.15-3.01-.12-.28-.5-1.43.11-2.97 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.61 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.54.23 2.69.11 2.97.72.79 1.15 1.79 1.15 3.01 0 4.31-2.63 5.26-5.13 5.54.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.78.54A11.2 11.2 0 0 0 12 .8Z"/></svg>
+      </a>
+      <a href="https://orcid.org/0009-0008-3665-8492" title="ORCID" aria-label="ORCID">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5a10.5 10.5 0 1 0 0 21 10.5 10.5 0 0 0 0-21ZM8.1 17.3H6.4V8.4h1.7v8.9Zm-.85-10.1a1.05 1.05 0 1 1 0-2.1 1.05 1.05 0 0 1 0 2.1Zm3.05 10.1V8.4h3.3c3.1 0 4.5 2.2 4.5 4.45 0 2.45-1.9 4.45-4.5 4.45h-3.3Zm1.7-1.55h1.45c2.1 0 3-1.35 3-2.9 0-1.4-.85-2.9-2.9-2.9h-1.55v5.8Z"/></svg>
+      </a>
+      <a href="mailto:mauricio.alvarado@pucp.edu.pe" title="mauricio.alvarado@pucp.edu.pe" aria-label="Email">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg>
+      </a>
+      <a class="cv" href="https://drive.google.com/file/d/1OF5Y9uFQQ7ilYbcbFqItDHaCuO5aO9Rm/view?usp=sharing" title="Curriculum Vitae" aria-label="CV">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>
+        <span>CV</span>
+      </a>
+    </nav>
+  </div>
+  <img src="photo.jpg" alt="Mauricio Alvarado">
+</header>
+
+<section class="about">
+  <p>Currently, I am a Consultant in the Research Department of the Inter-American Development Bank (IDB), where I work as a Research Assistant for <a href="https://sites.google.com/view/vanessa-alviarez/">Vanessa Alviarez</a>.</p>
+  <p>I received my Licentiate degree in Economics with distinction from PUCP (Peru) in November 2024 (after my Bachelor's degree in December 2023). The <a href="https://doi.org/10.1016/j.jimonfin.2025.103276">thesis</a> I defended for it was published in the <i>Journal of International Money and Finance</i>.</p>
+  <p>I am also a <a href="#teaching">Teaching Assistant</a> at PUCP: advanced time series econometrics (graduate program) and intermediate macroeconomics (undergraduate program).</p>
+  <div class="interests">
+  <h3>Research Interests</h3>
+  <ul>
+    <li><i>Fields:</i> Empirical macroeconomics, uncertainty, monetary policy, and inflation dynamics.</li>
+    <li><i>Methods:</i> Large Bayesian VARs, stochastic volatility, sign-restricted identification, among others.</li>
+  </ul>
+  </div>
+</section>
+
+<section id="research">
+  <h2>Publications</h2>
+  <ol class="papers">
+    <li>
+      <p class="ptitle"><a class="title" href="https://doi.org/10.1016/j.jimonfin.2025.103276">Time-Varying Effects of Financial Uncertainty Shocks on Macroeconomic Fluctuations in Peru</a></p>
+      <p class="pmeta">with <a href="https://www.pucp.edu.pe/profesor/gabriel-rodriguez-briones/">Gabriel Rodríguez</a></p>
+      <p class="pmeta"><i>Journal of International Money and Finance</i>, 152, 103276, 2025</p>
+      <div class="btns"><button type="button" class="pill toggle" aria-expanded="false" aria-controls="abs1">Abstract</button><a class="pill" href="https://drive.google.com/file/d/1GB8cNS3m8t-R8juZpmU6UnOFui84BHZz/view?usp=sharing"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>Working Paper</a><a class="pill" href="https://drive.google.com/file/d/1ZQSt6b4mEMCL-_EzMQcFTGNqd20INDNC/view?usp=sharing"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>Appendix</a></div>
+      <div class="drop" id="abs1" hidden>
+        <p>This article employs a family of VAR models with time-varying parameters and stochastic volatility (TVP-VAR-SV) to estimate the impact of external financial uncertainty shocks on a set of macroeconomic variables in Peru for the period from 1996Q1 to 2022Q4. The main findings can be summarized as follows: (i) a simple VAR model with stochastic volatility is sufficient to capture uncertainty dynamics compared to TVP-VAR alternatives; (ii) uncertainty shocks have a negative and significant impact on private investment growth in the medium and long term; (iii) the impact on private investment growth is three times greater than that on GDP growth; (iv) uncertainty shocks behave like aggregate supply shocks, leading to an increase in the inflation rate; and (v) uncertainty shocks have stronger effects in scenarios characterized by unfavorable financial conditions.</p>
+      </div>
+    </li>
+  </ol>
+
+  <h2 style="margin-top:30px">Work in Progress</h2>
+  <ol class="papers">
+    <li>
+      <p class="ptitle"><span class="title">Inflation Uncertainty, Nominal Anchoring, and Incomplete Convergence: Time-Varying Evidence from Latin America and the G7</span></p>
+      <p class="pmeta">with <a href="https://www.pucp.edu.pe/profesor/paul-castillo-bardalez/">Paul Castillo B.</a> and <a href="https://www.pucp.edu.pe/profesor/gabriel-rodriguez-briones/">Gabriel Rodríguez</a></p>
+      <div class="btns"><button type="button" class="pill toggle" aria-expanded="false" aria-controls="abs2">Abstract</button><a class="pill" href="https://drive.google.com/file/d/1qm54nt7iOZe7_e1U59LK4vEvonP8ihR6/view?usp=sharing"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>Early Version</a></div>
+      <div class="drop" id="abs2" hidden>
+        <p>We assess nominal anchoring in seven Latin American countries relative to the G7 economies by tracing the pass-through from inflation uncertainty to inflation over 1948Q1–2025Q4. We estimate the time-varying parameter stochastic volatility-in-mean (TVP-SVM) model developed by Chan (2017) and interpret the coefficient on inflation uncertainty as a reduced-form measure of nominal anchoring, taking the analysis beyond a conventional test of the Cukierman–Meltzer hypothesis. A coefficient close to zero implies negligible pass-through to inflation, consistent with well-anchored expectations; positive values point to weaker anchoring, as uncertainty feeds into inflation.</p>
+        <p>The estimates show that the pass-through was generally positive during high-inflation episodes, including the Great Inflation and Latin American hyperinflations. The G7 economies generally achieved stronger anchoring sooner and sustained it for longer, with Germany providing the clearest benchmark. Inflation targeting (IT) weakened the pass-through in Latin America, but the region’s convergence with the G7 remained incomplete. These findings point to persistent cross-country differences in monetary credibility and nominal anchoring.</p>
+      </div>
+    </li>
+    <li>
+      <p class="ptitle"><span class="title">Identifying the Effects of Macroeconomic Shocks using Large VAR Models and Sign Restrictions</span></p>
+      <p class="pmeta">with Juan Diego Goicochea and <a href="https://www.pucp.edu.pe/profesor/gabriel-rodriguez-briones/">Gabriel Rodríguez</a></p>
+    </li>
+  </ol>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="entry job">
+    <div class="row"><span class="org">Pontifícia Universidade Católica do Rio de Janeiro (PUC-Rio)</span><span class="date">2027 – 2029</span></div>
+    <div class="role">M.Sc. in Economics (incoming) · Rio de Janeiro, Brazil</div>
+  </div>
+  <div class="entry job">
+    <div class="row"><span class="org">Pontificia Universidad Católica del Perú (PUCP)</span><span class="date">2018 – 2024</span></div>
+    <div class="role">Lima, Peru</div>
+    <div class="course"><div class="row"><span class="cname">Licentiate in Economics, with distinction</span><span class="sem">2024</span></div></div>
+    <div class="course"><div class="row"><span class="cname">B.Sc. in Economics</span><span class="sem">2018 – 2023</span></div></div>
+  </div>
+  <div class="entry job">
+    <div class="row"><span class="org">Complementary education</span></div>
+    <div class="course"><div class="row"><span><span class="cname">Fundamentals of Real Analysis</span> <span class="code">MAT600</span></span><span class="sem">Aug – Dec 2026</span></div>
+      <div class="prof">Pontificia Universidad Católica del Perú</div></div>
+    <div class="course"><div class="row"><span class="cname">Extension Course in Advanced Economics</span><span class="sem">Jan – Apr 2025</span></div>
+      <div class="prof">Central Reserve Bank of Peru (BCRP)</div></div>
+    <div class="course"><div class="row"><span><span class="cname">Advanced Econometrics: Time Series</span> <span class="code">1ECO78</span></span><span class="sem">Aug – Dec 2022</span></div>
+      <div class="prof">Graduate course, Pontificia Universidad Católica del Perú</div></div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+
+  <div class="entry job">
+    <div class="row"><span class="org">Inter-American Development Bank (IDB), Research Department</span><span class="date">Jul 2025 – Dec 2026</span></div>
+    <div class="role">Consultant and Research Assistant for <a href="https://sites.google.com/view/vanessa-alviarez/">Vanessa Alviarez</a> · Washington, D.C. (remote from Lima)</div>
+    <p>Research assistance on trade, multinationals, and competition: harmonized datasets and replication packages for two papers, macroeconomic data pipelines for the Latin Macro Watch (LMW) database, and validation of the CompeteLAC competition database.</p>
+    <details>
+      <summary>Details</summary>
+      <div class="drop">
+        <h4>Research assistance</h4>
+        <ul>
+          <li><span class="cite"><a href="https://doi.org/10.1057/s41308-026-00334-0">How Shocks Travel: The Cross-Border Impact of Natural Disasters in Firm Networks</a> (<a href="https://sites.google.com/view/vanessa-alviarez/">Alviarez, V.</a>, <a href="https://bcfujiy.github.io/">Fujiy, B. C.</a>, <a href="https://angelespinozae.github.io/">Espinoza E., A.</a>, and <a href="https://sites.google.com/site/tomaszswiecki/">Swiecki, T.</a>). <i>IMF Economic Review</i>, 2026 [<a href="https://doi.org/10.5281/zenodo.22085065">Replication package</a>]</span>
+            <span class="task">Built the data processing pipeline for Panjiva, U.S. Census, and other sources; processed the final datasets; and built the replication package in R, SAS, and Python. Applied the final corrections before submission.</span></li>
+          <li><span class="cite"><a href="https://drive.google.com/file/d/1OqtUWJXNyWmwFpR7fdhmuIjjpTtCwHhO/view">Whose Deficit? How Ownership Shapes U.S. External Imbalances</a> (<a href="https://www.hbs.edu/faculty/Pages/profile.aspx?facId=6629">Alfaro, L.</a>, <a href="https://sites.google.com/view/vanessa-alviarez/">Alviarez, V.</a>, and Santana, D.). Working paper, 2026</span>
+            <span class="task">Led the processing of more than 50 <a href="https://www.bea.gov/international/direct_investment_multinational_companies_comprehensive_data.htm">BEA tables on U.S. Direct Investment Abroad</a> (1983–2023) into 15 harmonized datasets in Python, with consistent sector and region definitions over time. Built a balanced industry-by-country panel, imputing missing values. Supported the replication package.</span></li>
+        </ul>
+        <h4><a href="https://data.iadb.org/dataset/latin-macro-watch-dataset">Latin Macro Watch (LMW)</a>: macroeconomic data for Latin America and the Caribbean</h4>
+        <ul>
+          <li>Built complete download and processing pipelines in Python for five countries, including the automated extraction of tables from PDF reports.</li>
+          <li>Maintained and updated the data for all 28 countries in the database.</li>
+        </ul>
+        <h4>CompeteLAC: competition indicators for Latin America</h4>
+        <ul>
+          <li>Validated the indicators of the <a href="https://competelac.fislac.com/">CompeteLAC</a> database for 7 countries (Brazil, Chile, Colombia, Costa Rica, Ecuador, Mexico, and Uruguay), with R and Python code for extraction and quality checks.</li>
+          <li>Built the final consolidated database with the indicators retained after validation.</li>
+          <li>Oversaw the last updates of the website before its public launch and documented the pending improvements.</li>
+        </ul>
+        <h4>Policy and outreach</h4>
+        <ul>
+          <li>Prepared country presentations of the IDB flagship report <a href="https://publications.iadb.org/en/markets-development-improving-lives-through-competition"><i>Markets for Development: Improving Lives through Competition</i></a> (DIA 2025) for Bolivia, Colombia, Ecuador, Guatemala, Paraguay, Peru, and the Dominican Republic, with literature reviews, CompeteLAC figures, and speaker notes.</li>
+          <li>Drafted blog posts on the DIA 2025 for the IDB's Research for Development.</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+
+  <div class="entry job">
+    <div class="row"><span class="org">Banco de Crédito del Perú (BCP)</span><span class="date">May 2024 – Jan 2025</span></div>
+    <div class="role">Junior Treasury Risk Analyst · Lima, Peru</div>
+    <details>
+      <summary>Details</summary>
+      <div class="drop"><ul>
+        <li>Prepared profit-and-loss reports on bond and swap positions for the trading desks.</li>
+        <li>Reported daily risk levels and limits for trading and Asset and Liability Management (ALM) positions.</li>
+        <li>Wrote Python routines to automate daily tasks, including the trading bond management report.</li>
+        <li>Prepared ALM reports, such as the banking book for the Treasury bond position.</li>
+      </ul></div>
+    </details>
+  </div>
+
+  <div class="entry job">
+    <div class="row"><span class="org">Pontificia Universidad Católica del Perú (PUCP)</span><span class="date">Sep 2023 – Dec 2023</span></div>
+    <div class="role">Research Assistant for <a href="https://www.pucp.edu.pe/profesor/gabriel-rodriguez-briones/">Gabriel Rodríguez</a> · Lima, Peru</div>
+    <p>Developed an early version of <i>Inflation Uncertainty, Nominal Anchoring, and Incomplete Convergence</i>, which I later continued as a co-author.</p>
+    <details>
+      <summary>Details</summary>
+      <div class="drop"><ul><li>Estimated Bayesian time-series models, updated the data, reviewed the literature, and analyzed the results.</li></ul></div>
+    </details>
+  </div>
+
+  <div class="entry job">
+    <div class="row"><span class="org">Interbank</span><span class="date">Mar 2023 – Jan 2024</span></div>
+    <div class="role">Portfolio Monitoring Intern · Lima, Peru</div>
+    <details>
+      <summary>Details</summary>
+      <div class="drop"><ul>
+        <li>Monitored and identified the retail customer profiles that drive risk in the consumer banking portfolio.</li>
+        <li>Built views, tables, and processes in Oracle (PL/SQL).</li>
+        <li>Implemented a data processing pipeline in Python for a model that classifies customers who default.</li>
+      </ul></div>
+    </details>
+  </div>
+
+  <div class="entry job">
+    <div class="row"><span class="org">APOYO Consultoría</span><span class="date">Jan 2022 – Oct 2022</span></div>
+    <div class="role">Economic Studies Intern · Lima, Peru</div>
+    <details>
+      <summary>Details</summary>
+      <div class="drop"><ul>
+        <li>Prepared charts and key messages on the economic outlook for client presentations of the Business Advisory Service.</li>
+        <li>Updated the databases that track economic sectors, business confidence, and fiscal accounts.</li>
+        <li>Led a project to estimate the government's fiscal impulse, for which I proposed the methodology.</li>
+      </ul></div>
+    </details>
+  </div>
+</section>
+
+<section id="teaching">
+  <h2>Teaching</h2>
+  <div class="entry job">
+    <div class="row"><span class="org">Pontificia Universidad Católica del Perú (PUCP)</span><span class="date">2024 – present</span></div>
+    <div class="role">Teaching Assistant · Department of Economics · Lima, Peru</div>
+    <div class="level">Graduate · M.Sc. in Economics</div>
+      <div class="course">
+        <div class="row"><span><span class="cname">Advanced Econometrics: Time Series</span> <span class="code">1ECO78</span></span><span class="sem">2025-II, 2026-II</span></div>
+        <div class="prof">with <a href="https://www.pucp.edu.pe/profesor/miguel-ataurima-arellano">Miguel Ataurima Arellano, M.Sc.</a>, <a href="https://www.pucp.edu.pe/profesor/fernando-perez-forero">Fernando Pérez Forero, Ph.D.</a>, <a href="https://www.pucp.edu.pe/profesor/rafael-nivin-valdiviezo">Rafael Nivin, Ph.D.</a>, <a href="https://scholar.google.com/citations?user=DOydDYsAAAAJ&amp;hl=en">Carlos Abanto-Valle, Ph.D.</a></div>
+      </div>
+    <div class="level">Undergraduate · B.Sc. in Economics</div>
+      <div class="course">
+        <div class="row"><span><span class="cname">Macroeconomics II</span> <span class="code">ECO293</span></span><span class="sem">2026-II</span></div>
+        <div class="prof">with <a href="https://scholar.google.com/citations?user=qJFkin8AAAAJ&amp;hl=en">Patricia Lengua, M.Sc.</a></div>
+      </div>
+      <div class="course">
+        <div class="row"><span><span class="cname">Thesis Seminar II</span> <span class="code">1ECO48</span></span><span class="sem">2025-II, 2026-I, 2026-II</span></div>
+        <div class="prof">multiple lecturers</div>
+      </div>
+      <div class="course">
+        <div class="row"><span><span class="cname">Programming Laboratory: R and Python</span> <span class="code">1ECO35</span></span><span class="sem">2024-II, 2025-II</span></div>
+        <div class="prof">lab-based course</div>
+      </div>
+      <div class="course">
+        <div class="row"><span><span class="cname">Thesis Seminar I</span> <span class="code">1ECO47</span></span><span class="sem">2025-I</span></div>
+        <div class="prof">multiple lecturers</div>
+      </div>
+      <div class="course">
+        <div class="row"><span><span class="cname">Macroeconomics I</span> <span class="code">ECO290</span></span><span class="sem">2025-I</span></div>
+        <div class="prof">with <a href="https://www.pucp.edu.pe/profesor/felix-jimenez-jaimes">Félix Jiménez, Ph.D.</a></div>
+      </div>
+      <div class="course">
+        <div class="row"><span><span class="cname">Intermediate Econometrics: Time Series</span> <span class="code">1ECO24</span></span><span class="sem">2024-I</span></div>
+        <div class="prof">with <a href="https://www.pucp.edu.pe/profesor/miguel-ataurima-arellano">Miguel Ataurima Arellano, M.Sc.</a></div>
+      </div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <dl class="skills">
+    <dt>Programming</dt><dd>Python · MATLAB · Stata · SAS · SQL · R · LaTeX</dd>
+    <dt>Econometrics</dt><dd>Time Series · Bayesian Inference · Cross Section · Panel Data</dd>
+    <dt>Data &amp; Research</dt><dd>APIs · Web Scraping · Data Cleaning · Big Data · Machine Learning</dd>
+    <dt>Languages</dt><dd>English (advanced) · Spanish (native)</dd>
+  </dl>
+</section>
+
+<footer><span>© 2026 Mauricio Alvarado</span><span>Last updated: December 2026</span></footer>
+</div>
+<script>
+document.querySelectorAll('.toggle').forEach(function(b){
+  b.addEventListener('click',function(){
+    var d=document.getElementById(b.getAttribute('aria-controls'));
+    var open=b.getAttribute('aria-expanded')==='true';
+    b.setAttribute('aria-expanded',String(!open)); d.hidden=open;
+  });
+});
+</script>
+</body>
+</html>
